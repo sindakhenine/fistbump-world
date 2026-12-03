@@ -58,6 +58,44 @@
         events and RSVPs, blocks and reports. We use these to run the service you ask for (Art.
         6(1)(b) GDPR).
       </p>
+      <p id="conversation-pictures-voice">
+        <strong>Pictures and voice messages in conversations</strong>: when you send a picture or a
+        voice message in a conversation, we store it in Fistbump’s private storage (Supabase,
+        London). Each picture is redrawn as a new image without its hidden details (such as the
+        camera, the time and the place it was taken); only that copy is delivered, and the file you
+        uploaded is deleted. No one checks your pictures or voice messages before they are
+        delivered, and they are not sent to any other company, such as an AI service. Only you and
+        the member you are talking to can open them, and only while the conversation is open between
+        you: a block or the end of the conversation stops it. There is never a public link. If you
+        choose “View once”, the other member can open it one time, and it is deleted about 10 minutes
+        after they open it, or after 14 days if they never do. We can’t stop the other person from
+        taking a screenshot or recording their screen. You can delete any message you sent, for both
+        of you, at any time: its file is deleted within minutes. Deleting your account deletes the
+        pictures and voice messages of your conversations. If someone reports a picture or a voice
+        message to us, we keep its file while we look into it and for 30 days after, even if the
+        message was deleted; only the Fistbump team can open it, for that report, and each opening
+        is logged. Deleting either account removes it too. Your data download lists the pictures and
+        voice messages you sent, without the files (Art. 6(1)(b) and (f) GDPR).
+      </p>
+      <!-- chat-auto-delete: this paragraph and the line in "How long we keep data" describe the
+           30-day deletion as switched on. Do not push the website before the switch-on
+           (docs/pending-migrations/chat_auto_delete_on.sql, step 3). -->
+      <p id="conversations-30-days">
+        <strong>Conversations are deleted after 30 days</strong>: the messages in your
+        conversations, with their pictures, voice messages and emotes, are deleted automatically
+        30 days after they were sent, and so are the written message of an invitation and the
+        notifications that show a message. Messages sent before this started are deleted 30 days
+        after it started. While a report about a conversation is being looked into, and for 30 days
+        after it was handled, the reported member’s messages in that conversation are kept for the
+        Fistbump team only: from 30 days after they were sent, neither of you can see or download
+        them, and they are deleted once the report no longer needs them. A report keeps its own
+        copy of reported words (see “Safety” below). Our weekly backup leaves conversations out;
+        database copies made before this change still hold the messages of that time until they
+        are deleted, 90 days after they were made, and an older copy of a picture or voice message
+        is deleted within 97 days after the message was deleted. Our database provider’s daily backups are kept 7
+        days, so a deleted message can stay in them for up to 7 more days (Art. 6(1)(b) and (f)
+        GDPR).
+      </p>
       <p>
         <strong>Profile photo</strong>: if you upload your own profile photo, it is stored in
         Fistbump’s photo storage (Supabase, London) and shown, like your X photo, to the members
@@ -691,8 +729,9 @@
         Some things go earlier: Available today within 10 minutes after it ends, Interested and
         Going 90 days after the event, app view codes shortly after midnight, app view totals after 400
         days, profile visit codes shortly after midnight, weekly profile numbers after 8 weeks, and
-        the notes we keep to stop abuse within 3 days. Events are deleted 400 days after
-        they end, and messages from the contact form 6 months after they were sent. The verdict of
+        the notes we keep to stop abuse within 3 days. Messages in conversations are deleted 30 days
+        after they were sent (see “Conversations are deleted after 30 days” above). Events are
+        deleted 400 days after they end, and messages from the contact form 6 months after they were sent. The verdict of
         a Season photo check (valid or not, and the reason code), and of a second check after a
         request for a review, stays with the meeting it belongs to. Anthropic normally deletes the copy of a photo it received within 30 days; “The photo
         check” above lists the exceptions. Your choice of a check by a person is kept until you
