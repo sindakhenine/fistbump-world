@@ -14,7 +14,7 @@
     </header>
     <main>
       <h1>Privacy policy</h1>
-      <p class="updated">Last updated 17 December 2026</p>
+      <p class="updated">Last updated 27 December 2026</p>
 
       <h2>Who is responsible</h2>
       <p>
@@ -398,8 +398,11 @@
         quests they finished and where they stand), what is in your wardrobe, how long you played
         and when you played last, so you can go on where you stopped on any device (Art. 6(1)(b)
         GDPR). The game uses your Fistbump sign-in; there is no second account. While you play,
-        other players in the same world see your champion’s name, looks, level and movements, and
-        our live server passes these on without keeping them, except pieces that are being forged.
+        other players in the same world receive your champion’s name, looks, level and movements,
+        with a game identifier that stays the same for this champion. Our live server checks your
+        pass for the game and your champion (level, score, wardrobe) with our database. It keeps
+        what it needs in its memory while you play and briefly if your connection drops, and saves
+        only the pieces that are being forged.
         If you help another player or win a crest together, your champion’s name stays in what they
         keep, also when your account is gone. Without a connection your last steps wait on your own
         device until they reach your account. A champion you delete or start again is kept for 30
@@ -723,7 +726,13 @@
           server’s lookups of website addresses (see “Your website’s icon”). Its security check
           (Turnstile) runs on the email sign-in form, which only logins made by the team use (App
           Store review, for example), to tell a person from a script. There it receives the
-          visitor’s IP address and details of the browser. Signing in with X never shows it.
+          visitor’s IP address and details of the browser. Signing in with X never shows it. It also
+          delivers the files of the game Fist Isle and receives your IP address when you open it.
+        </li>
+        <li>
+          <strong>Fly.io</strong> (Fly.io, Inc., USA) runs the live server of Fist Isle on a machine
+          in Frankfurt, Germany. While you play, it receives your IP address, and what the live
+          server needs passes through it (see “Fist Isle: World Crests” above).
         </li>
         <li>
           <strong>Anthropic</strong> (under its terms for customers in the European Economic
@@ -750,15 +759,16 @@
         </li>
       </ul>
       <p>
-        Supabase, Expo, Cloudflare, GitHub, Resend and Anthropic process personal data on our behalf
-        (processors, Art. 28 GDPR). Stripe, Apple, Google and X Corp. handle the data they receive under their own
+        Supabase, Expo, Cloudflare, Fly.io, GitHub, Resend and Anthropic process personal data on
+        our behalf (processors, Art. 28 GDPR). Stripe, Apple, Google and X Corp. handle the data they receive under their own
         privacy policies.
       </p>
       <p>
-        Some of these providers are based in the USA (Expo, X Corp., GitHub, Cloudflare, Resend) or may
-        process data outside the EU; Anthropic processes data in the USA and possibly other
+        Some of these providers are based in the USA (Expo, X Corp., GitHub, Cloudflare, Fly.io, Resend) or
+        may process data outside the EU; Anthropic processes data in the USA and possibly other
         countries. For Anthropic, the EU’s standard contractual clauses in its data processing
-        addendum apply. For the others we are confirming which safeguard applies to the transfer
+        addendum apply. Fly.io takes part in the EU–US Data Privacy Framework. For the others we are
+        confirming which safeguard applies to the transfer
         (the EU–US Data Privacy Framework or the EU’s standard contractual clauses) and will list
         it here; until then, write to us for the current state.
       </p>
